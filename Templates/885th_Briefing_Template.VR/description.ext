@@ -1,0 +1,9 @@
+// 885th briefing template - slide screen ready to go.
+// Copy this whole folder, rename it to your op (Operation_Name.Map), then swap the slides.
+author = "885th Bloodpack Division";
+onLoadName = "885th Briefing";
+onLoadMission = "Briefing room with an 885th slide screen.";
+briefingName = "885th Briefing";
+
+// Players who join mid-briefing see whatever slide is up
+joinUnassigned = 1;
