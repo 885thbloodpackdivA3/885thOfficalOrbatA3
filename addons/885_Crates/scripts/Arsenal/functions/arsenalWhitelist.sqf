@@ -565,8 +565,6 @@ BPD_whitelist = [
     "885th_Rain_P2_Helmet",
     "885th_Recruit_P2_Helm",
     "885th_Rios_P2_Helmet",
-    "885th_Screwball_P2_ARF_Helm",
-    "885th_Stormer_P2_Helmet",
     "885th_Strawberry_P2_Helmet",
     "885th_Sunshine_P2_Helm",
     "885th_Sushi_P2_ARF_Helm",
@@ -592,6 +590,7 @@ BPD_whitelist = [
     "885th_Fyrnock_QRF_P2_Helm",
     "885th_Nexu_QRF_P2_Helm",
     "885th_Bullets_P2_Helmet",
+    "885th_Cutler_P2_Helm",
 
     // ---------------- Uniforms (48) ----------------
     "885th_AdvRecon_Uniform",
@@ -628,7 +627,6 @@ BPD_whitelist = [
     "885th_Recruit_Uniform",
     "885th_Rios_Uniform",
     "885th_Scorch_Katarn_Uniform",
-    "885th_Screwball_Uniform",
     "885th_Smith_Uniform",
     "885th_Sytha_Uniform",
     "885th_Thunder_Uniform",
@@ -644,7 +642,7 @@ BPD_whitelist = [
     "885th_Charge_Uniform",
 
 
-    // ---------------- Vests (77) ----------------
+    // ---------------- Vests (76) ----------------
     "885th_Clone_Holster",
     "885th_Clone_Holster2",
     "885th_Clone_Holster3",
@@ -657,8 +655,6 @@ BPD_whitelist = [
     "885th_Cust_VestV4_Rig_Nightfall",
     "885th_Cust_VestV4_Rig_ONI",
     "885th_Cust_VestV4_Rig_Rios",
-    "885th_Cust_VestV4_Rig_Screwball",
-    "885th_Cust_VestV4_Rig_Stormer",
     "885th_Cust_VestV4_Rig_Sytha",
     "885th_Cust_VestV4_Rig_Thunder",
     "885th_IDA_VestV4_ARC_Rig",
@@ -685,7 +681,6 @@ BPD_whitelist = [
     "885th_Najax_Scout_Vest",
     "885th_Najax_Vest_scout",
     "885th_ONI_MC_Kama",
-    "885th_Screwball_Command_Vest",
     "885th_vest_base",
     "885th_vest_EOD_base",
     "885th_vest_medic_base",
