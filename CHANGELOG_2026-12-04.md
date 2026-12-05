@@ -30,6 +30,11 @@
 - Skipped automatically if the Quad Cannon mod isn't loaded
 
 **Clone HUD**
+- New: **Clone Immersive Mode** (CBA settings > 885th Clone HUD > 14). First-person view from inside the helmet:
+  - Brow and cheek plates, blue visor glass with soft edges, and a ray-shield shimmer
+  - GPS distance to your nearest objective
+  - Clean Visor option that fades the rest of the HUD
+  - Clears when you aim down sights, and is off in pilot mode
 - Pilot HUD: warning tones, a countermeasure icon and pilot mode improvements
 - Tac Map now matches cTab zoom exactly (MicroDAGR, Android and Tablet), and BFT markers follow the MicroDAGR mode
 - cTab and Tac Map fixes, intel and HUD event handler fixes, ammo display update
