@@ -8,6 +8,14 @@
  *  - nobody inside = the meter drifts back to the current owner (half speed)
  * BPD_CP_state: 0 idle, 1 Republic capturing, 2 CIS capturing, 3 contested.
  */
+
+// Pick up posts the init handler missed (Zeus-placed posts don't fire it), every 3 s.
+// register skips posts that are already set up.
+if (isNil "BPD_CP_nextScan" || {time >= BPD_CP_nextScan}) then {
+    BPD_CP_nextScan = time + 3;
+    {[_x] call BPD_CP_fnc_register} forEach (allMissionObjects "BPD_CommandPost");
+};
+
 {
     private _cp = _x;
     if (isNull _cp) then {continue};
