@@ -8,7 +8,7 @@ params ["_box"];
 //  Every line ends with a comma EXCEPT the very last entry.
 // ============================================================
 BPD_whitelist = [
-    // ---------------- Weapons (85) ----------------
+    // ---------------- Weapons (86) ----------------
     "3AS_FusionCutter_F",
     "885th_773",
     "885th_773_BR",
@@ -93,6 +93,7 @@ BPD_whitelist = [
     "885th_Z8_Experimental_F",
     "IDA_A260P",
     "IDA_DC23",
+    "885th_FusionCutter_F",
 
     // ---------------- Weapon Attachments (80) ----------------
     "3AS_bipod_DC15L_F",
