@@ -15,7 +15,8 @@ private _dim = (floor (diag_tickTime * 2)) mod 2 == 1; // pulse: 0.5 s bright, 0
     private _capturing = (_cp getVariable ["BPD_CP_state", 0]) in [1, 2];
     private _key = [
         _cp getVariable ["BPD_CP_owner", ""], _me, _cp getVariable ["BPD_CP_id", -1], getPosATL _cp,
-        round ((_cp getVariable ["BPD_CP_progress", 0]) * 40), _capturing && _dim
+        round ((_cp getVariable ["BPD_CP_progress", 0]) * 40), _capturing && _dim,
+        _cp getVariable ["BPD_CP_name", ""], _cp getVariable ["BPD_CP_radius", 12] // redraw map marker after Zeus edits
     ];
     if !(_key isEqualTo (_cp getVariable ["BPD_CP_visKey", []])) then {
         _cp setVariable ["BPD_CP_visKey", _key];

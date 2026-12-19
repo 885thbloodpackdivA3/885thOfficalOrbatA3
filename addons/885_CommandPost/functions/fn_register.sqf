@@ -33,7 +33,7 @@ _cp allowDamage false;
 _cp setVariable ["BPD_CP_id", _id, true];
 _cp setVariable ["BPD_CP_name", _name, true];
 _cp setVariable ["BPD_CP_radius", _radius, true];
-_cp setVariable ["BPD_CP_time", _time];
+_cp setVariable ["BPD_CP_time", _time, true]; // public so the Zeus attributes window shows it
 _cp setVariable ["BPD_CP_owner", _owner, true];
 _cp setVariable ["BPD_CP_progress", [0, 1, -1] select (["", "WEST", "EAST"] find _owner), true];
 _cp setVariable ["BPD_CP_state", 0, true];

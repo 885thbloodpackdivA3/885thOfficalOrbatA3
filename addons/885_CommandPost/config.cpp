@@ -43,6 +43,7 @@ class CfgFunctions
             class applyVisuals {};
             class clientTick {};
             class announce {};
+            class zeusAttributes {};
         };
     };
 };
@@ -168,6 +169,9 @@ class CfgVehicles
         editorPreview = "\ls\core\addons\props\data\ui\editorPreviews\ls_commandPost_republic_white.jpg";
         armor = 50000;
         destrType = "DestructNo";
+        // No vanilla Zeus attribute window: Zeus Enhanced then opens its own, with the command post settings
+        curatorInfoType = "";
+        curatorInfoTypeEmpty = "";
 
         // Index 1 = Republic insignia, 2 = CIS insignia; everything after stays hidden.
         // Colours are set per player by script (blue = friendly, red = enemy, white = neutral).

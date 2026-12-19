@@ -12,4 +12,5 @@ if (hasInterface) then {
     BPD_CP_markers = createHashMap; // post id -> post object, for this client's local map markers
     ["BPD_CP_ownerChanged", {_this call BPD_CP_fnc_announce}] call CBA_fnc_addEventHandler;
     [{call BPD_CP_fnc_clientTick}, 0.25] call CBA_fnc_addPerFrameHandler;
+    call BPD_CP_fnc_zeusAttributes; // Zeus Enhanced double-click settings, if ZEN is loaded
 };
