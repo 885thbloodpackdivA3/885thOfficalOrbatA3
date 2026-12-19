@@ -76,7 +76,7 @@ class CfgWeapons
         scope = 2;
         scopeArsenal = 2;
         author = "885th Bloodpack Division";
-        displayName = "[885th] Portable Holoprojector";
+        displayName = "[885th] Portable Holo-Map";
         descriptionShort = "Deployable holographic map. Self-interact > Equipment > Deploy holomap.";
         // Model and icon are referenced from Legion Studios: Core (not copied)
         picture = "\ls\core\addons\holoprojector\data\ui\bountyPuck_ui_ca.paa";
