@@ -1,0 +1,14 @@
+CHANGELOG - [885th] Talon Smuggler Initiative
+==========================================
+
+2026-12-19 14:45:04  -  10 units, 10 vehicles, 7 groups
+  Units added: Talon | Mud Ripper Skirmisher
+  Groups added: Light Assualt Squad
+  Groups removed: Light Assualt Team
+
+2026-12-19 11:05:02  -  9 units, 10 vehicles, 7 groups
+  No changes to units, loadouts, vehicles or groups.
+
+2026-12-19 10:10:57  -  9 units, 10 vehicles, 7 groups
+  First export.
+

@@ -1,0 +1,12 @@
+name = "[885th] Talon Smuggler Initiative";
+author = "CC-3142/11 ONI";
+tooltip = "[885th] Talon Smuggler Initiative";
+overview = "Independent faction (10 units, 10 vehicles, 7 groups). Made with Faction Forge.";
+picture = "\a3\Data_F_Exp\Flags\flag_SYND_CO.paa";
+logo = "\a3\Data_F_Exp\Flags\flag_SYND_CO.paa";
+logoOver = "\a3\Data_F_Exp\Flags\flag_SYND_CO.paa";
+logoSmall = "\a3\Data_F_Exp\Flags\flag_SYND_CO.paa";
+hideName = 0;
+hidePicture = 0;
+actionName = "Faction Forge";
+action = "";
